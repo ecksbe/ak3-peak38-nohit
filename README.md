@@ -1,5 +1,7 @@
 # AK(3): no balanced-presentation route with total length at most 38
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24765626.svg)](https://doi.org/10.5281/zenodo.24765626)
+
 **Status: computational result, not independently verified.** Not a formal (Lean) proof.
 
 ## Claim
@@ -28,6 +30,9 @@ published independently in the SAIR ACC Proof Track entry P025. Caps 24 and 26 a
 2. Visited keys: the visited-key set was not stored, so it cannot be re-checked after the run.
 3. Quotient = literal: the quotient was checked against a literal (no-quotient) search only up to length 17.
 Any of these could in principle hide a missed route. No second engine has repeated the length-38 search.
+
+## Cite
+DOI: [10.5281/zenodo.24765626](https://doi.org/10.5281/zenodo.24765626) (all versions; v1.0 is [10.5281/zenodo.24765627](https://doi.org/10.5281/zenodo.24765627)).
 
 ## Authors
 memcon.ai. The search engine, runs and this write-up were made by AI agents (Claude and GPT models) run by the team.
