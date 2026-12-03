@@ -1,0 +1,2 @@
+[fwd] ac-00399 nohit keys=8694374 t=6.1s
+reps=1 hit=0 nohit=1 truncated=0 skipped=0 reconstruct_failed=0 transported=0 resumed_rows=0 backward=complete keys=1105 total=6.2s
