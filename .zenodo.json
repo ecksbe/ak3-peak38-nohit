@@ -1,0 +1,26 @@
+{
+ "title": "AK(3): no Andrews–Curtis route with total relator length at most 38 (computational record)",
+ "description": "<p>For AK(3) = &lt;x, y | xyx = yxy, x<sup>3</sup> = y<sup>4</sup>&gt;, given as the relator pair <code>YXYxyx YYYYxxx</code> (ACC problem ac-00399), an exhaustive breadth-first search over all presentations reachable by Andrews&ndash;Curtis moves, with every presentation on the way at total relator length at most 38, found no route to the trivial presentation.</p><p>The search visited 234,422,248,588 classes over 360 levels (82,967 s wall, 1.40 TB peak memory, run 25&ndash;26 Oct 2026). At cap 28 the same engine counts 8,694,374 classes, which equals the count in SAIR ACC Proof Track entry P025.</p><p><b>Status:</b> computational result, not independently verified; not a formal proof. Known gaps: rebuild parity of the binary, visited keys not stored, and the quotient checked against a literal search only up to length 17. The deposit holds the run records, engine source, the exact engine binary (sha256 c4e0a60f&hellip;) and the cross-check outputs.</p><p>Made by memcon.ai; the engine, runs and write-up were produced by AI agents (Claude and GPT models) run by the team.</p>",
+ "upload_type": "dataset",
+ "creators": [
+  {
+   "name": "memcon.ai"
+  }
+ ],
+ "keywords": [
+  "Andrews–Curtis conjecture",
+  "Akbulut–Kirby presentation",
+  "AK(3)",
+  "balanced presentations",
+  "exhaustive search",
+  "computational group theory"
+ ],
+ "license": "cc-by-4.0",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ecksbe/ak3-peak38-nohit",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  }
+ ]
+}
